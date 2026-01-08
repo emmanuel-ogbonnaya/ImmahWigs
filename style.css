@@ -1,6 +1,9 @@
 *{
     box-sizing: border-box;
 }
+body {
+    font-family: Roboto Condensed;
+}
 .nav-logo img{
     width: 120px;
     border-radius: 50px;
